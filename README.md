@@ -188,16 +188,16 @@ Building production-grade ML systems, LLM applications, and intelligent automati
 **[View All Merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AAmresh-01&type=pullrequests)**
 
 ---
-## Featured Projects
-
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| [Graphsight](https://github.com/Amresh-01/Graphsight) | Local-first RAG observability engine tracking "Retrieved vs. Used" context gaps using zero-cost lexical trace algorithms to eliminate token bloat | Python, LangGraph, Pydantic, Monorepo |
-| [PingGod](https://github.com/Amresh-01/pinggod) | Distributed website uptime monitoring system with Redis Stream worker queues, incident state machines, and Next.js status pages | TypeScript, Next.js 15, Express, Redis Streams, PostgreSQL |
-| [LetAgents](https://github.com/Amresh-01/letagents) | Cloud platform providing autonomous coding agents with infrastructure provisioning, deployment, and operational observability | Next.js, TypeScript, Drizzle ORM, PostgreSQL, Tailwind |
-| [Canteeno](https://github.com/Amresh-01/Canteeno) | High-concurrency backend ordering system with JWT authentication, WebSocket real-time updates, and optimized MongoDB queries | Node.js, Express, MongoDB, WebSocket, JWT |
-
+## 🌟 Featured Projects
+| Project | Description | Tech Stack | Links |
+|---------|-------------|------------|-------|
+| **Graphsight Pro** | Local-first RAG observability engine tracking "Retrieved vs. Used" context gaps using zero-cost lexical trace algorithms to eliminate token bloat | Python, LangGraph, Pydantic, FastAPI, React | [GitHub](https://github.com/Amresh-01/Graphsight) · [Live Demo](https://graphsight.amreshdev.me) · [PyPI](https://pypi.org/project/graphsight-pro/) |
+| **CineSpot** | 3D interactive cinema ticket booking platform with realistic auditorium sightline simulation and zero-double-booking guarantees using PostgreSQL pessimistic row locking | React, TypeScript, Three.js, Node.js, PostgreSQL | [GitHub](https://github.com/Amresh-01/Movie-ticket) · [Live App](https://cinespot.amreshdev.me) |
+| **PingGod** | Distributed website uptime monitoring system with Redis Stream worker queues, incident state machines, and Next.js status pages | TypeScript, Next.js 15, Express, Redis Streams, PostgreSQL | [GitHub](https://github.com/Amresh-01/pinggod) · [Live API](https://pinggod-api.onrender.com) |
+| **LetAgents** | Cloud platform providing autonomous coding agents with infrastructure provisioning, deployment, and operational observability | Next.js, TypeScript, Drizzle ORM, PostgreSQL, Tailwind | [GitHub](https://github.com/Amresh-01/letagents) · [Live Site](https://letagents.dev) |
+| **Canteeno** | High-concurrency backend ordering system with JWT authentication, WebSocket real-time updates, and optimized MongoDB queries | Node.js, Express, MongoDB, WebSocket, Redis | [GitHub](https://github.com/Amresh-01/Canteeno) · [Live App](https://canteeno-peach.vercel.app/) |
 ---
+
 
 ## Let's Connect
 
