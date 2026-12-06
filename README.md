@@ -2,7 +2,7 @@
 
 Backend engineer. I build systems that stay correct under load: PostgreSQL concurrency, job queues, and AI infra.
 
-**Founding Engineer @ [OneyBT](https://oneybt.com)** · Backend Intern @ Valoron Consulting (multi-tenant SaaS, TypeScript + PostgreSQL + Prisma) · B.Tech CSE '27
+Backend Intern @ Valoron Consulting (multi-tenant SaaS, TypeScript + PostgreSQL + Prisma) · B.Tech CSE '27
 
 [amreshdev.me](https://www.amreshdev.me) · [LinkedIn](https://www.linkedin.com/in/amresh-chaurasiya-513421308/) · [X](https://x.com/Amresh__01) · amresh.codes@gmail.com
 
