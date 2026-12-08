@@ -62,9 +62,6 @@ Agents pull 10–15 chunks into context but answer from 2–3. Graphsight shows 
 <!--REVIEW:START-->
 - **[kubeflow/docs-agent](https://github.com/kubeflow/docs-agent)**: [fix(pipelines): add collection lease coordination to prevent concurrent ingestion races (#286)](https://github.com/kubeflow/docs-agent/pull/287) · 2026-11-04
 - **[foss42/apidash](https://github.com/foss42/apidash)**: [Fix auto pong](https://github.com/foss42/apidash/pull/1890) · 2026-10-27
-- **[robocurve/inspect-robots](https://github.com/robocurve/inspect-robots)**: [fix: route hook-raised halt-class errors through halted path (#401)](https://github.com/robocurve/inspect-robots/pull/404) · 2026-08-22
-- **[InsForge/InsForge](https://github.com/InsForge/InsForge)**: [fix: expose suppressed status in send-raw](https://github.com/InsForge/InsForge/pull/1648) · 2026-07-08
-- **[confident-ai/deepeval](https://github.com/confident-ai/deepeval)**: [Fix #2821: NoMetricsError in LangChain/LangGraph getting-started exam…](https://github.com/confident-ai/deepeval/pull/2832) · 2026-07-02
 <!--REVIEW:END-->
 
 **Recently shipped in my own projects**
