@@ -1,6 +1,6 @@
 # Amresh Chaurasiya
 
-Backend engineer. I build systems that stay correct under load: PostgreSQL concurrency, job queues, and AI infra.
+Backend engineer who also builds AI agent tooling. I make systems that stay correct under load (PostgreSQL concurrency, job queues) and the infra around LLM agents: tracing, evals, and security.
 
 Backend Intern @ Valoron Consulting (multi-tenant SaaS, TypeScript + PostgreSQL + Prisma) · B.Tech CSE '27
 
@@ -33,14 +33,24 @@ Agents pull 10–15 chunks into context but answer from 2–3. Graphsight shows 
 
 ---
 
+## AI agents & evals
+
+- **Agent observability:** [Graphsight](https://github.com/Amresh-01/Graphsight) traces LangGraph, LlamaIndex and CrewAI agents and scores which retrieved context the model actually used. Published on PyPI as `graphsight-pro`.
+- **Evals for robot and VLA models:** merged fixes in RoboCurve's eval framework for physical-AI models ([#41](https://github.com/robocurve/inspect-robots/pull/41), [#170](https://github.com/robocurve/inspect-robots/pull/170)).
+- **AI security agents:** per-tool hashing, change tracking and provider usage validation in 0security ([#367](https://github.com/0sec-labs/0security/pull/367), [#313](https://github.com/0sec-labs/0security/pull/313)).
+- **Agents writing to real systems:** made Twenty CRM record when a write came from an MCP or AI agent ([#22215](https://github.com/twentyhq/twenty/pull/22215)).
+- **ML & deep learning:** PyTorch, scikit-learn and pandas for training and evaluating models.
+
+---
+
 ## Open source highlights
 
 | Project | What I shipped |
 |---|---|
-| **[Twenty](https://github.com/twentyhq/twenty)** (open-source CRM) | Records written by MCP and AI agents are now stamped with the agent as their source ([#22215](https://github.com/twentyhq/twenty/pull/22215)) |
-| **[InsForge](https://github.com/InsForge/InsForge)** (backend for AI coding agents) | Multi-admin support for self-hosted dashboards: database-backed admins, bcrypt, soft-delete, timing-safe credential checks ([#1495](https://github.com/InsForge/InsForge/pull/1495)) · Postgres permission fix for backups ([#1563](https://github.com/InsForge/InsForge/pull/1563)) · [#1623](https://github.com/InsForge/InsForge/pull/1623) |
-| **[0security](https://github.com/0sec-labs/0security)** (AI security harness) | Per-tool hashing and change tracking for plugins ([#367](https://github.com/0sec-labs/0security/pull/367)), per-tool breakdown in the web UI ([#372](https://github.com/0sec-labs/0security/pull/372)), custom-provider usage validation ([#313](https://github.com/0sec-labs/0security/pull/313)) |
-| **[RoboCurve inspect-robots](https://github.com/robocurve/inspect-robots)** (eval framework for robot/VLA models) | Success-evaluation fallback and handling of empty/dark frames ([#41](https://github.com/robocurve/inspect-robots/pull/41)), guided config errors ([#170](https://github.com/robocurve/inspect-robots/pull/170)) |
+| <img src="https://github.com/twentyhq.png?size=40" width="18" height="18" alt="" /> **[Twenty](https://github.com/twentyhq/twenty)** (open-source CRM) | Records written by MCP and AI agents are now stamped with the agent as their source ([#22215](https://github.com/twentyhq/twenty/pull/22215)) |
+| <img src="https://github.com/InsForge.png?size=40" width="18" height="18" alt="" /> **[InsForge](https://github.com/InsForge/InsForge)** (backend for AI coding agents) | Multi-admin support for self-hosted dashboards: database-backed admins, bcrypt, soft-delete, timing-safe credential checks ([#1495](https://github.com/InsForge/InsForge/pull/1495)) · Postgres permission fix for backups ([#1563](https://github.com/InsForge/InsForge/pull/1563)) · [#1623](https://github.com/InsForge/InsForge/pull/1623) |
+| <img src="https://github.com/0sec-labs.png?size=40" width="18" height="18" alt="" /> **[0security](https://github.com/0sec-labs/0security)** (AI security harness) | Per-tool hashing and change tracking for plugins ([#367](https://github.com/0sec-labs/0security/pull/367)), per-tool breakdown in the web UI ([#372](https://github.com/0sec-labs/0security/pull/372)), custom-provider usage validation ([#313](https://github.com/0sec-labs/0security/pull/313)) |
+| <img src="https://github.com/robocurve.png?size=40" width="18" height="18" alt="" /> **[RoboCurve inspect-robots](https://github.com/robocurve/inspect-robots)** (eval framework for robot/VLA models) | Success-evaluation fallback and handling of empty/dark frames ([#41](https://github.com/robocurve/inspect-robots/pull/41)), guided config errors ([#170](https://github.com/robocurve/inspect-robots/pull/170)) |
 
 ---
 
@@ -83,4 +93,5 @@ Agents pull 10–15 chunks into context but answer from 2–3. Graphsight shows 
 ---
 
 ## Stack I use daily
-TypeScript · Node.js · PostgreSQL · Prisma · Redis · Python · FastAPI · Docker
+**Backend:** TypeScript · Node.js · PostgreSQL · Prisma · Redis · FastAPI · Docker  
+**AI / ML:** Python · PyTorch · scikit-learn · pandas · LangGraph · LlamaIndex
