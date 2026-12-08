@@ -23,9 +23,12 @@ const clean = (t) => t.replace(/[|\r\n]+/g, " ").replace(/\s+/g, " ").trim();
 const line = (pr, date) =>
   `- **[${repoOf(pr)}](https://github.com/${repoOf(pr)})**: [${clean(pr.title)}](${pr.html_url}) · ${day(date)}`;
 
+// Only show open PRs from the last 60 days, so stale ones don't look abandoned.
+const since = new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10);
+
 const [merged, open, own] = await Promise.all([
   search(`author:${USER} type:pr is:merged -user:${USER}`, 8),
-  search(`author:${USER} type:pr is:open -user:${USER}`, 5),
+  search(`author:${USER} type:pr is:open -user:${USER} created:>=${since}`, 5),
   search(`author:${USER} type:pr is:merged user:${USER} -repo:${USER}/${USER}`, 6),
 ]);
 
