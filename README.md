@@ -76,18 +76,18 @@ Agents pull 10–15 chunks into context but answer from 2–3. Graphsight shows 
 
 **Recently shipped in my own projects**
 <!--SHIPPED:START-->
+- **[Amresh-01/Movie-ticket](https://github.com/Amresh-01/Movie-ticket)**: [Add email OTP password recovery and session revocation](https://github.com/Amresh-01/Movie-ticket/pull/7) · 2026-12-18
+- **[Amresh-01/Movie-ticket](https://github.com/Amresh-01/Movie-ticket)**: [Add interface motion and interruptible auditorium feedback](https://github.com/Amresh-01/Movie-ticket/pull/6) · 2026-12-18
 - **[Amresh-01/Movie-ticket](https://github.com/Amresh-01/Movie-ticket)**: [PR-5: Distinguish API failures from missing and empty states](https://github.com/Amresh-01/Movie-ticket/pull/4) · 2026-12-05
 - **[Amresh-01/Movie-ticket](https://github.com/Amresh-01/Movie-ticket)**: [Measure the 500-customer flash-sale workload](https://github.com/Amresh-01/Movie-ticket/pull/5) · 2026-12-05
 - **[Amresh-01/Movie-ticket](https://github.com/Amresh-01/Movie-ticket)**: [Gate Render startup on the Neon migration cutover](https://github.com/Amresh-01/Movie-ticket/pull/3) · 2026-12-05
 - **[Amresh-01/Movie-ticket](https://github.com/Amresh-01/Movie-ticket)**: [PR-1: Exercise booking invariants against PostgreSQL](https://github.com/Amresh-01/Movie-ticket/pull/2) · 2026-12-04
-- **[Amresh-01/Movie-ticket](https://github.com/Amresh-01/Movie-ticket)**: [PR-0: Harden API configuration and remove demo credentials](https://github.com/Amresh-01/Movie-ticket/pull/1) · 2026-12-04
-- **[Amresh-01/Graphsight](https://github.com/Amresh-01/Graphsight)**: [Gate PyPI release on tests and wheel smoke test](https://github.com/Amresh-01/Graphsight/pull/4) · 2026-12-04
 <!--SHIPPED:END-->
 
 [All my merged PRs →](https://github.com/search?q=author%3AAmresh-01+is%3Apr+is%3Amerged+-user%3AAmresh-01&type=pullrequests)
 
 <!--UPDATED:START-->
-<sub>Auto-updated by a GitHub Action on 2026-12-08.</sub>
+<sub>Auto-updated by a GitHub Action on 2026-12-19.</sub>
 <!--UPDATED:END-->
 
 ---
