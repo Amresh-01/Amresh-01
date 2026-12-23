@@ -2,9 +2,9 @@
 
 **Forward Deployed Engineer @ Stealth Startups** · B.Tech CSE ’27
 
-I build booking systems and tools for debugging AI agents. As a backend intern at Valoron Consulting, I worked on a multi-tenant SaaS product using TypeScript, PostgreSQL and Prisma.
+I build backend systems and tools for debugging AI agents. As a backend intern at Valoron Consulting, I worked on a multi-tenant SaaS product using TypeScript, PostgreSQL and Prisma.
 
-[Portfolio](https://www.amreshdev.me) · [LinkedIn](https://www.linkedin.com/in/amresh-chaurasiya-513421308/) · [X](https://x.com/Amresh__01)
+[More projects](#more-projects) · [Portfolio](https://www.amreshdev.me) · [LinkedIn](https://www.linkedin.com/in/amresh-chaurasiya-513421308/) · [X](https://x.com/Amresh__01)
 
 ## CineSpot
 
@@ -23,12 +23,51 @@ If one customer selects A1 then A2 and another selects A2 then A1, each transact
 
 When a customer tried to release a seat, the dialog could close even if the API request failed. That made a seat look released while the hold was still active. I [changed the dialog to stay open on failure](https://github.com/Amresh-01/Movie-ticket/pull/4) so the customer can retry.
 
-## AI tooling and open source
+## More projects
 
-- **[Graphsight](https://github.com/Amresh-01/Graphsight)** scores how closely each passage retrieved by an AI agent matches its answer. It runs locally without another model call. [Open the demo](https://graphsight.amreshdev.me/) or run `pip install graphsight-pro`.
+### AI and developer tools
+
+| Project | What it does |
+| --- | --- |
+| [Graphsight](https://github.com/Amresh-01/Graphsight) · [Demo](https://graphsight.amreshdev.me/) | Compares retrieved passages with an AI agent’s answer locally, without another model call. |
+| [AgentOS](https://www.amreshdev.me/work/agentos) | Coordinates AI agents, background workers, tools and memory on a self-hosted server. |
+| [LoadForge](https://www.amreshdev.me/work/loadforge) | Runs API load tests and tracks performance as traffic increases. |
+| [PulseWatch](https://www.amreshdev.me/work/pulsewatch) | Monitors uptime and helps teams manage incidents. |
+| [GraphMind](https://www.amreshdev.me/work/graphmind) | Connects information across documents so users can search and query it. |
+| [GitView](https://github.com/Amresh-01/GitView) | Lets users explore GitHub data through the GitHub API. |
+
+### Web apps
+
+| Project | What it does |
+| --- | --- |
+| [Canteeno](https://github.com/Amresh-01/Canteeno) · [Demo](https://canteeno-peach.vercel.app/) | Handles food orders and cafeteria operations on campus. |
+| [HealthcareAI](https://github.com/Amresh-01/HealthcareAi) · [Frontend](https://github.com/Amresh-01/HealhcareAi-frontend) · [Demo](https://healhcare-ai.vercel.app/) | Combines a health information chatbot with symptom analysis. |
+| Startup Hunt *(in progress)* | Matches engineers with hiring YC startups and tracks outreach and follow-ups. |
+| [Jobify](https://github.com/Amresh-01/Jobify) | Lets employers post jobs and applicants manage their applications. |
+| [Real-Time Chat](https://github.com/Amresh-01/Real-Time-Chat) | Lets users exchange messages in real time. |
+| [Notes App](https://github.com/Amresh-01/Notes-App) | Creates, edits and stores personal notes online. |
+| [Ajay Cafe](https://github.com/Amresh-01/Ajay_cafe) | Helps manage café operations and customer interactions. |
+| [Crypto Tracker](https://github.com/Amresh-01/Crypto-Tracker) | Tracks cryptocurrency prices using CoinGecko data. |
+| [Product Hunt](https://github.com/Amresh-01/Product-Hunt) | Displays a product feed with simulated upvotes. |
+| [Portfolio](https://github.com/Amresh-01/new-portfolio) · [Website](https://www.amreshdev.me) | Collects my project write-ups, experience and open-source work. |
+
+<details>
+<summary>Earlier projects, data analysis and practice repos</summary>
+
+- **Frontend** · [Netflix landing page](https://github.com/Amresh-01/Netflix--project) · [Spotify project](https://github.com/Amresh-01/Spotify-project) · [React](https://github.com/Amresh-01/ReactJs) · [Next.js](https://github.com/Amresh-01/Nextjs-Practice)
+- **Python and data** · [House price analysis](https://github.com/Amresh-01/EDA) · [Object-oriented Python](https://github.com/Amresh-01/OOPS-Python)
+- **Deployment and personal sites** · [AWS deployment notes](https://github.com/Amresh-01/Aws-Deployment-command) · [GitHub Pages](https://github.com/Amresh-01/Amresh-01.github.io) · [Profile README](https://github.com/Amresh-01/Amresh-01)
+
+</details>
+
+## Open source
+
+- **[0security](https://github.com/0sec-labs/0security/pull/367)** — I added per-tool change tracking for plugins.
 - **[Twenty](https://github.com/twentyhq/twenty/pull/22215)** — I fixed how the CRM records the source of changes made by AI agents and MCP clients.
 - **[RoboCurve](https://github.com/robocurve/inspect-robots/pull/41)** — I fixed how the robotics evaluation framework handles empty and dark video frames.
 - **[InsForge](https://github.com/InsForge/InsForge/pull/1495)** — I added support for multiple admins on self-hosted dashboards.
+
+[Browse my open-source forks](https://github.com/Amresh-01?tab=repositories&type=fork)
 
 <details>
 <summary>Recent pull requests and project activity</summary>
