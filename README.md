@@ -1,5 +1,7 @@
 # Amresh Chaurasiya
 
+**Forward Deployed Engineer @ Stealth Startups**
+
 Backend engineer who also builds AI agent tooling. I make systems that stay correct under load (PostgreSQL concurrency, job queues) and the infra around LLM agents: tracing, evals, and security.
 
 Backend Intern @ Valoron Consulting (multi-tenant SaaS, TypeScript + PostgreSQL + Prisma) · B.Tech CSE '27
