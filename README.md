@@ -34,7 +34,6 @@ When a customer tried to release a seat, the dialog could close even if the API 
 | [LoadForge](https://www.amreshdev.me/work/loadforge) | Runs API load tests and tracks performance as traffic increases. |
 | [PulseWatch](https://www.amreshdev.me/work/pulsewatch) | Monitors uptime and helps teams manage incidents. |
 | [GraphMind](https://www.amreshdev.me/work/graphmind) | Connects information across documents so users can search and query it. |
-| [GitView](https://github.com/Amresh-01/GitView) | Lets users explore GitHub data through the GitHub API. |
 
 ### Web apps
 
@@ -43,22 +42,6 @@ When a customer tried to release a seat, the dialog could close even if the API 
 | [Canteeno](https://github.com/Amresh-01/Canteeno) · [Demo](https://canteeno-peach.vercel.app/) | Handles food orders and cafeteria operations on campus. |
 | [HealthcareAI](https://github.com/Amresh-01/HealthcareAi) · [Frontend](https://github.com/Amresh-01/HealhcareAi-frontend) · [Demo](https://healhcare-ai.vercel.app/) | Combines a health information chatbot with symptom analysis. |
 | Startup Hunt *(in progress)* | Matches engineers with hiring YC startups and tracks outreach and follow-ups. |
-| [Jobify](https://github.com/Amresh-01/Jobify) | Lets employers post jobs and applicants manage their applications. |
-| [Real-Time Chat](https://github.com/Amresh-01/Real-Time-Chat) | Lets users exchange messages in real time. |
-| [Notes App](https://github.com/Amresh-01/Notes-App) | Creates, edits and stores personal notes online. |
-| [Ajay Cafe](https://github.com/Amresh-01/Ajay_cafe) | Helps manage café operations and customer interactions. |
-| [Crypto Tracker](https://github.com/Amresh-01/Crypto-Tracker) | Tracks cryptocurrency prices using CoinGecko data. |
-| [Product Hunt](https://github.com/Amresh-01/Product-Hunt) | Displays a product feed with simulated upvotes. |
-| [Portfolio](https://github.com/Amresh-01/new-portfolio) · [Website](https://www.amreshdev.me) | Collects my project write-ups, experience and open-source work. |
-
-<details>
-<summary>Earlier projects, data analysis and practice repos</summary>
-
-- **Frontend** · [Netflix landing page](https://github.com/Amresh-01/Netflix--project) · [Spotify project](https://github.com/Amresh-01/Spotify-project) · [React](https://github.com/Amresh-01/ReactJs) · [Next.js](https://github.com/Amresh-01/Nextjs-Practice)
-- **Python and data** · [House price analysis](https://github.com/Amresh-01/EDA) · [Object-oriented Python](https://github.com/Amresh-01/OOPS-Python)
-- **Deployment and personal sites** · [AWS deployment notes](https://github.com/Amresh-01/Aws-Deployment-command) · [GitHub Pages](https://github.com/Amresh-01/Amresh-01.github.io) · [Profile README](https://github.com/Amresh-01/Amresh-01)
-
-</details>
 
 ## Open source
 
